@@ -4,6 +4,7 @@
 .*
 
 html/
+_html/
 htmlcov/
 coverage/
 build/
@@ -18,3 +19,5 @@ local/
 
 !.gitignore
 !.travis.yml
+config.bat
+node_modules

@@ -1,6 +1,8 @@
 #! /usr/bin/env python
 from __future__ import print_function
 
+import utils.transport
+import utils.session
 import pytest
 import sys
 import os
@@ -12,7 +14,7 @@ PYTEST_ARGS = {
     'fast': ['tests', '-q'],
 }
 
-FLAKE8_ARGS = ['rest_framework_utils', 'tests', '--ignore=E501']
+FLAKE8_ARGS = ['drf_utils', 'tests', '--ignore=E501']
 
 
 sys.path.append(os.path.dirname(__file__))
