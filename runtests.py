@@ -1,6 +1,8 @@
 #! /usr/bin/env python
 from __future__ import print_function
 
+import utils.transport
+import utils.session
 import pytest
 import sys
 import os

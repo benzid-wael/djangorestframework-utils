@@ -19,3 +19,5 @@ local/
 
 !.gitignore
 !.travis.yml
+config.bat
+node_modules
